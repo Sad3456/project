@@ -1,0 +1,14 @@
+/Users/marina.sadykova/StudentProfile/bin/Debug/net10.0/StudentProfile
+/Users/marina.sadykova/StudentProfile/bin/Debug/net10.0/StudentProfile.deps.json
+/Users/marina.sadykova/StudentProfile/bin/Debug/net10.0/StudentProfile.runtimeconfig.json
+/Users/marina.sadykova/StudentProfile/bin/Debug/net10.0/StudentProfile.dll
+/Users/marina.sadykova/StudentProfile/bin/Debug/net10.0/StudentProfile.pdb
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.AssemblyInfoInputs.cache
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.AssemblyInfo.cs
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.csproj.CoreCompileInputs.cache
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.dll
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/refint/StudentProfile.dll
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.pdb
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/StudentProfile.genruntimeconfig.cache
+/Users/marina.sadykova/StudentProfile/obj/Debug/net10.0/ref/StudentProfile.dll

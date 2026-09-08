@@ -1,0 +1,14 @@
+/Users/marina.sadykova/StudentProfile/Task3/bin/Debug/net10.0/Task3
+/Users/marina.sadykova/StudentProfile/Task3/bin/Debug/net10.0/Task3.deps.json
+/Users/marina.sadykova/StudentProfile/Task3/bin/Debug/net10.0/Task3.runtimeconfig.json
+/Users/marina.sadykova/StudentProfile/Task3/bin/Debug/net10.0/Task3.dll
+/Users/marina.sadykova/StudentProfile/Task3/bin/Debug/net10.0/Task3.pdb
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.AssemblyInfoInputs.cache
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.AssemblyInfo.cs
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.csproj.CoreCompileInputs.cache
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.dll
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/refint/Task3.dll
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.pdb
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/Task3.genruntimeconfig.cache
+/Users/marina.sadykova/StudentProfile/Task3/obj/Debug/net10.0/ref/Task3.dll
